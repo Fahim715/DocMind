@@ -1,0 +1,15 @@
+# web API
+fastapi>=0.115
+uvicorn[standard]>=0.30
+python-multipart>=0.0.9
+pydantic-settings>=2.4
+# AI / ML (torch is installed separately, see the guide)
+sentence-transformers>=3.0
+transformers>=4.44
+qdrant-client>=1.12
+openai>=1.40          # free, open-source client library; we point it at Ollama (no OpenAI account needed)
+# document parsing
+pypdf>=5.0
+python-docx>=1.1
+# testing
+pytest>=8.0
