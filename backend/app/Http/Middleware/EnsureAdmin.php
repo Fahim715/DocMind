@@ -8,13 +8,10 @@ use Symfony\Component\HttpFoundation\Response;
 
 class EnsureAdmin
 {
-    /**
-     * Handle an incoming request.
-     *
-     * @param  Closure(Request): (Response)  $next
-     */
     public function handle(Request $request, Closure $next): Response
     {
+        abort_unless($request->user()?->isAdmin(), 403, 'Admins only.');
+
         return $next($request);
     }
 }
