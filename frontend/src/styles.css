@@ -1,1 +1,32 @@
-/* You can add global styles to this file, and also import other style files */
+:root { --bg: #f4f5f7; --panel: #ffffff; --ink: #15171a; --muted: #5d6270; --line: #dfe1e6; --accent: #ff4f00; --danger: #c62828;
+        color-scheme: light; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); }
+.topbar { display: flex; align-items: center; gap: 16px; padding: 10px 20px; background: var(--ink); color: #fff; }
+.topbar nav { display: flex; gap: 4px; flex: 1; }
+.topbar a { color: #fff; text-decoration: none; padding: 6px 10px; border-radius: 6px; }
+.topbar a.active { background: var(--accent); }
+.logo { font-size: 18px; }
+.page { padding: 16px 20px; max-width: 1200px; margin: 0 auto; }
+.card { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 16px; margin-bottom: 12px; }
+.narrow { max-width: 380px; margin: 60px auto; }
+form label { display: block; margin-bottom: 10px; font-size: 14px; color: var(--muted); }
+input, select, textarea { font: inherit; font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: #fff; width: 100%; }
+.toolbar input, .toolbar select { width: auto; }
+.toolbar { display: flex; gap: 8px; flex-wrap: wrap; align-items: end; margin: 8px 0; }
+.btn { font: inherit; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--line); background: #fff; cursor: pointer; min-height: 40px; }
+.btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; }
+.btn.danger { color: var(--danger); }
+.btn:disabled { opacity: .5; cursor: default; }
+.btn.full { width: 100%; }
+.link { background: none; border: 0; color: var(--accent); cursor: pointer; padding: 8px 0; }
+.error { color: var(--danger); }
+.muted { color: var(--muted); }
+.table { width: 100%; border-collapse: collapse; background: var(--panel); }
+.table th, .table td { text-align: left; padding: 8px; border-bottom: 1px solid var(--line); vertical-align: top; }
+.badge { padding: 2px 8px; border-radius: 99px; font-size: 13px; background: var(--line); }
+.badge[data-status="ready"] { background: #d9f2e1; color: #1d6b3a; }
+.badge[data-status="processing"], .badge[data-status="uploaded"] { background: #fff1d6; color: #8a5a00; }
+.badge[data-status="failed"] { background: #fde0e0; color: var(--danger); }
+.chip { display: inline-flex; gap: 4px; align-items: center; border: 1px solid var(--line); border-radius: 99px; padding: 2px 10px; font-size: 13px; }
+mark { background: #ffe3d3; }
